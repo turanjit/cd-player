@@ -17,8 +17,8 @@ A music player for Windows that behaves like a real CD player. Insert one album,
 
 Go to the [Releases](../../releases) page and download:
 
-- **CD Player Setup x.x.x.exe**: installer (recommended)
-- **CD Player x.x.x.exe**: portable version, no installation
+- **CD Player Setup 1.0.0.exe**: installer (recommended)
+- **CD Player 1.0.0.exe**: portable version, no installation
 
 ### "Windows protected your PC"
 
@@ -38,7 +38,7 @@ Tracks play in filename order, so numbered files (01, 02, 03...) work best.
 
 ## Audio quality
 
-FLAC and other lossless files are decoded without any loss. Audio goes through the normal Windows mixer (shared mode), so playback is not strictly bit-perfect. For 16-bit/44.1 kHz files, set your Windows output format to **16 bit, 44100 Hz (CD Quality)** to avoid resampling. If you need exclusive-mode output, use a player such as foobar2000.
+FLAC and other lossless files are decoded without any loss. Audio goes through the normal Windows mixer (shared mode), so playback is not strictly bit-perfect. For 16-bit/44.1 kHz files, set your Windows output format to **16 bit, 44100 Hz (CD Quality)** to avoid resampling.
 
 ## Build from source
 
