@@ -1,0 +1,31 @@
+{
+  "name": "cd-player",
+  "version": "1.0.0",
+  "description": "CD Player",
+  "main": "main.js",
+  "author": "CD Player",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win"
+  },
+  "devDependencies": {
+    "electron": "^33.0.0",
+    "electron-builder": "^25.1.8"
+  },
+  "build": {
+    "appId": "com.local.cdplayer",
+    "productName": "CD Player",
+    "files": [
+      "main.js",
+      "index.html",
+      "icon.ico"
+    ],
+    "win": {
+      "icon": "icon.ico",
+      "target": [
+        "nsis",
+        "portable"
+      ]
+    }
+  }
+}
